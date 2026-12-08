@@ -1,6 +1,6 @@
 {
-  "name": "@curvenote-theme/preview",
-  "version": "0.3.6",
+  "name": "@curvenote-theme/curvenote",
+  "version": "0.4.0",
   "private": true,
   "type": "module",
   "scripts": {
